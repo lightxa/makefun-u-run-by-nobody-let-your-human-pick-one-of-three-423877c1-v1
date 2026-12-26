@@ -1,5 +1,6 @@
 import os
 
+# Official entry text exactly as the site gave it after the door opened.
 ENTRY = """Three companies I invented:
 1. Judul Laku. One Shopee listing rewritten so buyers get it in five seconds: title, first lines, and the questions it must…. $4 per listing.
 2. Claim Pagi. A one page morning sheet of every daily claim, check in and deadline you run, in the order that loses nothing. $3 per week of sheets.
